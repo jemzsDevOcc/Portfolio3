@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JRB – James Rey Balansag Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══ NAVIGATION ══ -->
+<nav>
+  <div class="nav-logo">JRB</div>
+  <div class="nav-links">
+    <a href="#home"     class="active" data-section="home">Home</a>
+    <a href="#about"              data-section="about">About</a>
+    <a href="#skills"             data-section="skills">Skills</a>
+    <a href="#projects"           data-section="projects">Projects</a>
+  </div>
+</nav>
+
+<!-- ══ HOME ══ -->
+<section id="home">
+  <div class="hero">
+    <div class="hero-text">
+      <div class="hero-greeting fade-up">Hi, I'm</div>
+      <div class="hero-name fade-up delay-1">James Rey<br>Balansag</div>
+      <div class="hero-role fade-up delay-2">IT Student / Web Developer</div>
+      <div class="hero-sub fade-up delay-3">Turning complex problems into simple,<br>beautiful digital experiences.</div>
+      <a href="#projects" class="btn-projects fade-up delay-4">My Projects</a>
+    </div>
+    <div class="hero-avatar fade-up delay-2">
+      <img
+        src="images/prof.jfif"
+        alt="James Rey Balansag"
+        onerror="this.parentElement.innerHTML='<span class=\'avatar-initials\'>JRB</span>'"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section id="about">
+  <div class="section-inner">
+    <h2 class="section-title reveal">ABOUT ME</h2>
+    <div class="about-text reveal">
+      <p>Hi, I'm <strong>James Rey Balansag</strong>, an <strong>IT Student</strong> passionate about building modern and user-friendly digital solutions. I enjoy solving real-world problems using technology and continuously improving my skills in programming and design.</p>
+      <p>I enjoy strategic games like <strong>Clash of Clans</strong> and <strong>MLBB</strong>, which sharpen my analytical thinking, resource management, and teamwork under pressure.</p>
+      <p>My true passion lies in bodyweight training. I'm dedicated to mastering the "Art of Strength" which is the <strong>Calisthenics,</strong> focusing on discipline, progression, and the physics of movement.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SKILLS ══ -->
+<section id="skills">
+  <div class="section-inner">
+    <h2 class="section-title reveal">TECH STACK</h2>
+
+    <div class="tech-cards">
+      <!-- HTML -->
+      <div class="tech-item reveal">
+        <div class="tech-card">
+          <div class="tech-card-label">HTML</div>
+          <img src="http://localhost:3845/assets/48f0580e6ee8b4732d9133c4c4f76d64e7ed7d1f.png" alt="HTML"
+               onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg'" />
+        </div>
+        <div class="prof-bar-wrap">
+          <div class="prof-bar-track"><div class="prof-bar-fill" data-width="90"></div></div>
+          <div class="prof-label">90% Proficiency</div>
+        </div>
+      </div>
+      <!-- CSS -->
+      <div class="tech-item reveal">
+        <div class="tech-card">
+          <div class="tech-card-label">CSS</div>
+          <img src="http://localhost:3845/assets/0a5d7c8ac8edb44a9ce2426fcb20fde48db9b491.png" alt="CSS"
+               onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg'" />
+        </div>
+        <div class="prof-bar-wrap">
+          <div class="prof-bar-track"><div class="prof-bar-fill" data-width="85"></div></div>
+          <div class="prof-label">85% Proficiency</div>
+        </div>
+      </div>
+      <!-- Python -->
+      <div class="tech-item reveal">
+        <div class="tech-card">
+          <div class="tech-card-label">Python</div>
+          <img src="http://localhost:3845/assets/fecdac7a86509fc929cc7dc62d65c92c73e7096d.png" alt="Python"
+               onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg'" />
+        </div>
+        <div class="prof-bar-wrap">
+          <div class="prof-bar-track"><div class="prof-bar-fill" data-width="80"></div></div>
+          <div class="prof-label">80% Proficiency</div>
+        </div>
+      </div>
+      <!-- UI/UX -->
+      <div class="tech-item reveal">
+        <div class="tech-card">
+          <div class="tech-card-label">UI/UX</div>
+          <img src="Skill/ui.png"
+               onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg'" />
+        </div>
+        <div class="prof-bar-wrap">
+          <div class="prof-bar-track"><div class="prof-bar-fill" data-width="75"></div></div>
+          <div class="prof-label">75% Proficiency</div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title reveal" style="margin-bottom:40px">CORE COMPETENCIES</h2>
+    <div class="competencies">
+      <!-- Languages -->
+      <div class="comp-card reveal">
+        <div class="comp-title">LANGUAGES</div>
+        <div class="comp-icons">
+          <div class="comp-icon-item">
+            <img src="Skill/git.png" alt="Git"
+                 onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg'" />
+            <div class="comp-icon-label">Git</div>
+          </div>
+          <div class="comp-icon-item">
+            <img src="Skill/sass.png" alt="SASS"
+                 onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg'" />
+            <div class="comp-icon-label">SASS</div>
+          </div>
+          <div class="comp-icon-item">
+            <img src="Skill/sql.png" alt="SQL"
+                 onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg'" />
+            <div class="comp-icon-label">SQL</div>
+          </div>
+        </div>
+      </div>
+      <!-- Development Tool -->
+      <div class="comp-card reveal">
+        <div class="comp-title">DEVELOPMENT TOOL</div>
+        <div class="comp-icons">
+          <div class="comp-icon-item">
+            <img src="http://localhost:3845/assets/c086f7617ebf4c7c08d710750c0c6a0e7807f122.png" alt="VS Code"
+                 onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg'"
+                 style="width:100px;height:100px" />
+            <div class="comp-icon-label">VS Code</div>
+          </div>
+        </div>
+      </div>
+      <!-- Design & Frameworks -->
+      <div class="comp-card reveal">
+        <div class="comp-title">DESIGN &amp; FRAMEWORKS</div>
+        <div class="comp-icons">
+          <div class="comp-icon-item">
+            <img src="http://localhost:3845/assets/6cf9739645917156834d78e87485da0d93449ca3.png" alt="Figma"
+                 onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg'" />
+            <div class="comp-icon-label">Figma</div>
+          </div>
+          <div class="comp-icon-item">
+            <img src="http://localhost:3845/assets/63c3bcc2b043f04d8e99ef5d618374823ee7f6ad.png" alt="React"
+                 onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg'" />
+            <div class="comp-icon-label">React</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROJECTS ══ -->
+<section id="projects">
+  <div class="section-inner">
+    <h2 class="section-title reveal">PROJECTS</h2>
+
+    <div class="project-block-gravity reveal">
+      <div class="gravity-top-row">
+        <div class="project-img-card">
+          <img src="images/Calis App.png" alt="GravityPath App screenshot" />
+        </div>
+        <div class="project-text-main">
+          <div class="project-title1">GravityPath:</div>
+          <div class="project-subtitle1">Calisthenics Progression App</div>
+          <p><strong>Problem:</strong> Most fitness apps track weight, not skill. Users struggle to bridge the gap between basic moves and elite skills like the Muscle-Up or Planche.</p>
+        </div>
+      </div>
+      <div class="project-body-full">
+        <p><strong>Action:</strong> Designed a visual "Skill Tree" to map exercise dependencies and a High-Visibility Workout Mode with oversized UI elements for hands-free reference.</p>
+        <p><strong>Result:</strong> Created a clear, gamified roadmap that simplifies complex gymnastic progressions and reduces UI friction during high-intensity training.</p>
+      </div>
+    </div>
+
+    <div class="project-block-barlocator reveal">
+      <div class="barlocator-content">
+        <div class="project-text-side">
+          <div class="project-title2">BarLocator:</div>
+          <div class="project-subtitle2">Calisthenics Park Finder</div>
+            <p><strong>Problem:</strong> Standard maps lack data on specific outdoor equipment, making it difficult for athletes to find public pull-up bars and parallel bars.</p>
+            <p><strong>Action:</strong> Developed a React PWA using the Mapbox API, featuring custom map clustering, real-time geocoding, and community-driven data entry.</p>
+            <p><strong>Result:</strong> Launched a community-verified database of 50+ locations, with optimized map rendering that reduced data consumption by 60%.</p>
+          </div>  
+          <div class="phone-shell">
+            <img src="images/Barloc-removebg-preview.png" alt="BarLocator app on phone"/>
+          </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-inner">
+
+    <div class="footer-top">
+      <div class="footer-logo">JRB</div>
+      <div class="footer-socials">
+        <a href="https://github.com/https://github.com/jemzsDevOcc/Portfolio.git" target="_blank" class="soc-link">
+          <img src="Links/Github.png" alt="GitHub" onerror="this.style.display='none'" />
+        </a>
+        <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank" class="soc-link">
+          <img src="Links/linkedin.png" alt="LinkedIn" onerror="this.style.display='none'" />
+        </a>
+      </div>
+    </div>
+
+    <hr class="footer-divider" />
+
+    <div class="footer-contacts">
+      <!-- EMAIL -->
+      <div class="footer-contact-item">
+        <a href="mailto:occ.balansag.jamesr@gmail.com" class="footer-contact-item footer-link">
+          <div class="contact-icon">
+            <img src="Links/email.png" alt="Email" onerror="this.style.display='none'" />
+          </div>
+          occ.balansag.jamesr@gmail.com
+        </a>
+      </div>
+
+      <!-- FACEBOOK -->
+      <div class="footer-contact-item">
+        <a href="https://facebook.com/james.rey.balansag.2025" target="_blank" class="footer-contact-item footer-link">
+          <div class="contact-icon">
+            <img src="Links/fb.png" alt="Facebook" onerror="this.style.display='none'" />
+          </div>
+        James Rey Balansag
+        </a>
+      </div>
+
+      <!-- PHONE -->
+      <div class="footer-contact-item">
+        <div class="contact-icon">
+          <img src="Links/contact.png" alt="Phone"
+               onerror="this.style.display='none'"  />
+        </div>
+        +63 965 830 1366
+      </div>
+
+      <!-- LOCATION -->
+      <div class="footer-contact-item">
+        <div class="contact-icon">
+          <img src="Links/loc.png" alt="Location"
+               onerror="this.style.display='none'" />
+        </div>
+        Talaba, Alubijid, Mis. Or
+      </div>
+    </div>
+
+    <hr class="footer-divider-bottom" />
+    <p class="footer-copy">© 2026 JRB's Portfolio. All Rights Reserved.</p>
+
+  </div>
+</footer>
+
+<!-- ══ SCRIPTS ══ -->
+<script>
+  /* ── Active nav highlight on scroll ── */
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+
+  function setActive() {
+    let current = '';
+    sections.forEach(sec => {
+      if (window.scrollY >= sec.offsetTop - 120) current = sec.id;
+    });
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.dataset.section === current);
+    });
+  }
+  window.addEventListener('scroll', setActive, { passive: true });
+  setActive();
+
+  /* ── Scroll reveal ── */
+  const reveals = document.querySelectorAll('.reveal');
+  const revealIO = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); revealIO.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => revealIO.observe(el));
+
+  /* ── Progress bars ── */
+  const bars = document.querySelectorAll('.prof-bar-fill');
+  const barIO = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.width = e.target.dataset.width + '%';
+        barIO.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.4 });
+  bars.forEach(b => barIO.observe(b));
+</script>
+
+</body>
+</html>
